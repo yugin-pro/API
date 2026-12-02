@@ -456,7 +456,7 @@ class Application {
 
 window.addEventListener('load', async () => {
   const application = new Application();
-  await application.metacom.load('auth', 'console', 'example', 'files');
+  await application.metacom.load('auth', 'console', 'example', 'files', 'routing');
   const token = localStorage.getItem('metarhia.session.token');
   if (token) {
     const res = await api.auth.restore({ token });

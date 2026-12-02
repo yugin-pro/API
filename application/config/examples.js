@@ -1,7 +1,7 @@
 ({
   bus: false,
   scheduler: false,
-  metacom: false,
+  metacom: true,
   invoke: false,
   cache: false,
 });
